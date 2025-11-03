@@ -1,0 +1,11 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "route": "src.atividade_3.route_graph:graph",
+    "parallel": "src.atividade_3.parallel_graph:graph",
+    "orchestrator": "src.atividade_3.orchestrator_graph:graph",
+    "evaluation": "src.atividade_3.evaluator_optimizer_graph:graph",
+    "agent": "src.atividade_3.agent_graph:graph"
+  },
+  "env": ".env"
+}

@@ -1,6 +1,10 @@
 langchain
+langchain-anthropic
 langchain-core
 langchain-community
 langchain-groq
+langgraph
+langgraph-api
+langgraph-cli
 groq
 rich
