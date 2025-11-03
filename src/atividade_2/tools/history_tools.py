@@ -20,7 +20,7 @@ def buscar_evento_historico(
     evento_normalizado = evento.lower()
 
     eventos = {
-        "independencia do brasil": "A Independência do Brasil foi em 7 de setembro de 1822.",
+        "independência do brasil": "A Independência do Brasil foi em 7 de setembro de 1822.",
         "proclamação da república": "A Proclamação da República foi em 15 de novembro de 1889.",
         "descobrimento do brasil": "O Brasil foi descoberto em 22 de abril de 1500.",
     }
